@@ -5,8 +5,8 @@ The following formats are supported:
 * Strings.
 * Enums.
 * Arrays, of which the element type must be a supported format.
-* Classes that implement IList<>, of which the value type must be a support format.
-* Classes that implement IDictionary<,>, of which the key type must be a primitive or a string, and the value type must be a supported format.
+* Classes that implement `IList<>`, of which the value type must be a support format.
+* Classes that implement `IDictionary<,>`, of which the key type must be a primitive or a string, and the value type must be a supported format.
 * All other classes will be serialized/deserialized according to public properties. The types of all public properties must be a supported format. Note that get or set only properties are not supported and will result in an error.
 
 Furthermore, note that all classes must have a parameterless constructor, including those derived from `IList<>` and `IDictionary<,>`.
