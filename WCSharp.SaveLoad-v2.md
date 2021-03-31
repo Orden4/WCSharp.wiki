@@ -22,12 +22,14 @@ new SaveSystem<MySave>(new SaveSystemOptions
 ```
 
 The following properties are defined on `SaveSystemOptions`:
-* **Hash1** - Must be greater than 0. It is recommended to pick a large prime number.
-* **Hash2** - Must be greater than 0. It is recommended to pick a large prime number.
-* **Salt** - May not be empty. The salt to use on the string. You can just type or generate something random. Around 16 characters is sufficient.
-* **SaveFolder** - May not be empty. The folder in which to store the saves.
-* **BindSavesToPlayerName** - Whether saves are bound to the name of the player. If true, saves will have the player name contained in the filename, and upon loading this will be matched with the current player's name.
-* **Suffix** - Optional. The given string will be added to the filename of any save stored.
+| Name | Description |
+|---|---|
+| Hash1 | Must be greater than 0. It is recommended to pick a large prime number. |
+| Hash2 | Must be greater than 0. It is recommended to pick a large prime number. |
+| Salt | May not be empty. The salt to use on the string. You can just type or generate something random. Around 16 characters is sufficient. |
+| SaveFolder | May not be empty. The folder in which to store the saves. |
+| BindSavesToPlayerName | Whether saves are bound to the name of the player. If true, saves will have the player name contained in the filename, and upon loading this will be matched with the current player's name. |
+| Suffix | Optional. The given string will be added to the filename of any save stored. |
 
 More information on these properties can be found through IntelliSense within Visual Studio.
 

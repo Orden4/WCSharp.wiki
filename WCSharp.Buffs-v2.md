@@ -36,11 +36,11 @@ All buffs have the following features:
 
 # Type overview
 There are 5 base buffs defined that behave differently. These implement some more advanced behaviour, so you can use one of the complexity that meets your requirements. These are as follows:
-* **[[Passive buff|PassiveBuff]]** -- This is the most basic buff with no special features. |
-* **[[Ticking buff|TickingBuff]]** -- This buff adds an interval and event for handling tick behaviour. |
-* **[[Auto buff|AutoBuff]]** -- In addition to ticks, this buff can also automatically handle damage/healing. This buff corresponds to the buffs in version 1 of the buff system. |
-* **[[Rolling buff|RollingBuff]]** -- This is a specialised buff to manage multiple sub-buffs (stacks), each with their own duration, while only the "top-level" buff ticks. |
-* **[[Bound buff|BoundBuff]]** -- This buff implements special logic to handle connecting it to an in-game buff, which can be applied either via [[WCSharp.Dummies|WCSharp.Dummies]] or via an in-game aura. Besides the binding mechanic, it is functionally identical to the [[Ticking buff|TickingBuff]]. |
+* **[[Passive buff|PassiveBuff]]** - This is the most basic buff with no special features. |
+* **[[Ticking buff|TickingBuff]]** - This buff adds an interval and event for handling tick behaviour. |
+* **[[Auto buff|AutoBuff]]** - In addition to ticks, this buff can also automatically handle damage/healing. This buff corresponds to the buffs in version 1 of the buff system. |
+* **[[Rolling buff|RollingBuff]]** - This is a specialised buff to manage multiple sub-buffs (stacks), each with their own duration, while only the "top-level" buff ticks. |
+* **[[Bound buff|BoundBuff]]** - This buff implements special logic to handle connecting it to an in-game buff, which can be applied either via [[WCSharp.Dummies|WCSharp.Dummies]] or via an in-game aura. Besides the binding mechanic, it is functionally identical to the [[Ticking buff|TickingBuff]]. |
 
 # Properties
 | Name | Description |
