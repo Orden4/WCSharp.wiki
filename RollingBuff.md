@@ -1,8 +1,10 @@
 RollingBuff adds the following properties:
-* **IntervalLeft** - The time, in seconds, remaining until the next tick.
-* **Interval** - The time, in seconds, between each tick.
-* **IsMainStack** - Whether the current instance is the main stack (i.e. the instance that manages underlying instances).
-* **Buffs** - All buffs underlying the main buff instance.
+| Name | Description |
+|---|---|
+| IntervalLeft | The time, in seconds, remaining until the next tick. |
+| Interval | The time, in seconds, between each tick. |
+| IsMainStack | Whether the current instance is the main stack (i.e. the instance that manages underlying instances). |
+| Buffs | All buffs underlying the main buff instance. |
 
 These properties are used to invoke the custom `OnTick` handler every interval.
 If the target dies from actions performed in `OnTick`, `OnDeath` will automatically be called with `killingBlow = true`.

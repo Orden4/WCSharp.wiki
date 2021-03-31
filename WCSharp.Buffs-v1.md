@@ -35,12 +35,14 @@ public class TestBuff : Buff
 At this point, you should set these values to the appropriate values for the buff that you are creating.
 
 Similar to the above overrides on core properties of the buff, you can also override a number of methods to extend the behaviour of the buff. These are:
-* **OnApply** - Executes immediately upon application of the buff.
-* **OnDeath** - Executes immediately after Target dies.
-* **OnDispel** - Executes when an attempt is made to dispel the target.
-* **OnDispose** - Executes when the buff is removed for any reason whatsoever.
-* **OnExpire** - Executes when the buff expires by reaching the end of its duration. Does not trigger when the buff is removed via a dispel or target dies.
-* **OnTick** - Executes every Interval.
+| Method | Description |
+|---|---|
+| OnApply | Executes immediately upon application of the buff. |
+| OnDeath | Executes immediately after Target dies. |
+| OnDispel | Executes when an attempt is made to dispel the target. |
+| OnDispose | Executes when the buff is removed for any reason whatsoever. |
+| OnExpire | Executes when the buff expires by reaching the end of its duration. Does not trigger when the buff is removed via a dispel or target dies. |
+| OnTick | Executes every Interval. |
 
 These methods are not automatically overridden, as you probably don't need most or even all of them.
 

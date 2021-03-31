@@ -1,9 +1,11 @@
 The buff system can be supplied with additional parameters so that it can handle stacking buffs as desired, including things such as a stack counter and per-unit or per-player level stacking.
 This is achieved by supplying the `Add` method with a `StackBehaviour`. The following stack behaviours are defined:
-* **None** - Will not stack in any way
-* **Stack** - Will stack with all instances of itself
-* **StackCaster** - Will stack with all instances of itself cast by the same unit
-* **StackPlayer** - Will stack with all instances of itself cast by the same player
+| Name | Description |
+|---|---|
+| None | Will not stack in any way |
+| Stack | Will stack with all instances of itself |
+| StackCaster | Will stack with all instances of itself cast by the same unit |
+| StackPlayer | Will stack with all instances of itself cast by the same player |
 
 If the stack behaviour is anything except `None`, what will happen is that it will iterate over all buffs already on the target, and find buffs with the same type as the one being applied. When it finds one, it invokes the `OnStack` method of the buff currently applied to the target. The `OnStack` method can then be used to further customise what should happen on a stack attempt. For example, this is the default implementation:
 ```csharp
@@ -15,9 +17,11 @@ public override StackResult OnStack(Buff newStack)
 }
 ```
 This simply increases the `Stacks` property by the number of stacks on the new buff, refreshes the duration, and confirms that the buffs were stacked, at which point the new buff is discarded. The following stack results are defined:
-* **Reject** - The stack attempt is rejected, and the buffs will be applied separately
-* **Stack** - The stack attempt is successful, and the new buff is discarded
-* **Consume** - The stack attempt is successful, and the old buff is discarded (will be automatically disposed)
+| Name | Description |
+|---|---|
+| Reject | The stack attempt is rejected, and the buffs will be applied separately |
+| Stack | The stack attempt is successful, and the new buff is discarded |
+| Consume | The stack attempt is successful, and the old buff is discarded (will be automatically disposed) |
 
 Using these components, any stack behaviour can be achieved, some examples can be found below.
 

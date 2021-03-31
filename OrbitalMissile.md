@@ -1,8 +1,10 @@
 MomentumMissile adds the following properties:
-* **Speed** - This property behaves differently for orbital missiles. It defines a speed in units per second (negative to go clockwise). If you want to define speed in how long it takes to orbit once, use `OrbitalPeriod` instead.
-* **Range** - The distance at which the OrbitalMissile orbits from the origin. The speed of the missile after a range adjustment is determined by whether it was set via Speed or OrbitalPeriod.
-* **OrbitalPeriod** - The amount of time it takes to make one rotation in seconds. Use negative values to go clockwise. This can be used instead ofSpeed, and will ensure a consistent orbital period through Range adjustments.
-* **InitialAngle** - The initial angle in degrees at which this missile is created. If left at null, will use a random angle.
+| Name | Description |
+|---|---|
+| Speed | This property behaves differently for orbital missiles. It defines a speed in units per second (negative to go clockwise). If you want to define speed in how long it takes to orbit once, use `OrbitalPeriod` instead. |
+| Range | The distance at which the OrbitalMissile orbits from the origin. The speed of the missile after a range adjustment is determined by whether it was set via Speed or OrbitalPeriod. |
+| OrbitalPeriod | The amount of time it takes to make one rotation in seconds. Use negative values to go clockwise. This can be used instead ofSpeed, and will ensure a consistent orbital period through Range adjustments. |
+| InitialAngle | The initial angle in degrees at which this missile is created. If left at null, will use a random angle. |
 
 The orbital missile will orbit the target at the desired range. Unlike other missiles, it cannot impact the target.
 

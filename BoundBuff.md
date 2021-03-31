@@ -1,6 +1,8 @@
 BoundBuff adds the following properties:
-* **IntervalLeft** - The time, in seconds, remaining until the next tick.
-* **Interval** - The time, in seconds, between each tick.
+| Name | Description |
+|---|---|
+| IntervalLeft | The time, in seconds, remaining until the next tick. |
+| Interval | The time, in seconds, between each tick. |
 
 These properties are used to invoke the custom `OnTick` handler every interval.
 If the target dies from actions performed in `OnTick`, `OnDeath` will automatically be called with `killingBlow = true`.
