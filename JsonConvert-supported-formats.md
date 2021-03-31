@@ -1,3 +1,5 @@
+**Use of this package requires that the compilers IsExportMetadata property is set to true.**
+
 The following formats are supported:
 * All primitives (bool, int, etc.).
 * Strings.
