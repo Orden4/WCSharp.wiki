@@ -7,3 +7,7 @@ A number of convenience methods are defined to make mapmaking easier. Below is a
 - Extension methods are provided for various things, such as dealing damage or healing a unit, or iterating a group in an efficient manner.
 - Data classes are provided to simplify working with points and regions.
 - Util provides various convience methods for things such as calculating the distance/angle between points, or handling floating text.
+
+### IterateWithRemoval
+
+This method within ListExtensions deserves a special mention, as it implements behaviour to iterate a list and remove items from it as-you-go. In normal C#, this can be easily implemented with a for-loop, but due to quirks of the C# to Lua transpilation process the standard way of doing this breaks. There are various ways around this, the easiest approach being to use a separate list instead, but that eats performance. This extension method instead provides an easy-to-use generic means of iterating any list with in-between removals via a while loop, making it better for performance.

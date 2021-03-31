@@ -1,10 +1,10 @@
 **IMPORTANT: The save/load system required several properties to be initialised! Please read on!**
 
 To configure the system, a total of 4 properties on the SaveSystem class need to be configured:
-- Hash1
-- Hash2
-- SaveFolder
-- BindSavesToPlayerName
+* Hash1
+* Hash2
+* SaveFolder
+* BindSavesToPlayerName
 
 For information as to what these should be set to, please refer to the information provided by IntelliSense in Visual Studio.
 
@@ -46,8 +46,8 @@ public class SaveData : Saveable
 We can receive an instance of this class, loaded with all of the data present in a save file, using the following method: `var saveData = save.Deserialize<SaveData>();`.
 
 Due to the restrictions on reflection in Lua, a number of conditions must be met for the properties on this class:
-- Strings must be initialised to some non-null value, e.g. an empty string `""`.
-- Every property that should be saved/loaded needs to have its name suffixed with its type. You may add properties that are not suffixed to the class, but these will not be save/loaded automatically. The currently supported types are:
+* Strings must be initialised to some non-null value, e.g. an empty string `""`.
+* Every property that should be saved/loaded needs to have its name suffixed with its type. You may add properties that are not suffixed to the class, but these will not be save/loaded automatically. The currently supported types are:
 	* String  
 	* Byte  
 	* SByte  

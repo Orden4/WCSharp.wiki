@@ -1,9 +1,9 @@
 The buff system offers the following features:
-- Customise various properties of each buff such as duration, effect and tick interval.
-- Automatically manages buffs on any number of targets.
-- Automatically handles periodic damage/healing ticks.
-- Supports various events such as OnTick or OnExpire.
-- Supports dispelling based on custom buff types.
+* Customise various properties of each buff such as duration, effect and tick interval.
+* Automatically manages buffs on any number of targets.
+* Automatically handles periodic damage/healing ticks.
+* Supports various events such as OnTick or OnExpire.
+* Supports dispelling based on custom buff types.
 
 ***
 
@@ -36,12 +36,12 @@ public class TestBuff : Buff
 At this point, you should set these values to the appropriate values for the buff that you are creating.
 
 Similar to the above overrides on core properties of the buff, you can also override a number of methods to extend the behaviour of the buff. These are:
-- OnApply
-- OnDeath
-- OnDispel
-- OnDispose
-- OnExpire
-- OnTick
+* **OnApply** - Executes immediately upon application of the buff.
+* **OnDeath** - Executes immediately after Target dies.
+* **OnDispel** - Executes when an attempt is made to dispel the target.
+* **OnDispose** - Executes when the buff is removed for any reason whatsoever.
+* **OnExpire** - Executes when the buff expires by reaching the end of its duration. Does not trigger when the buff is removed via a dispel or target dies.
+* **OnTick** - Executes every Interval.
 
 These methods are not automatically overridden, as you probably don't need most or even all of them.
 
