@@ -10,14 +10,14 @@ The buff system offers the following features:
 For every buff that you want to use, you need to create a new class that extends the Buff abstract class.
 
 You'll want to create a class like this:
-```
+```csharp
 public class TestBuff : Buff
 {
 
 }
 ```
 Next, you can easily use the ALT+Enter combination to fill in the required properties by selecting "Implement abstract class", as well as create the required constructor with "Generate constructor <ClassName>(caster, target)", which will give you something like:
-```
+```csharp
 public class TestBuff : Buff
 {
 	public override float Duration { get; set; }
@@ -46,7 +46,7 @@ Similar to the above overrides on core properties of the buff, you can also over
 These methods are not automatically overridden, as you probably don't need most or even all of them.
 
 For example, a completed buff may look something like this:
-```
+```csharp
 public class LivingBomb : Buff
 {
 	public override float Duration { get; set; } = 15.0f;
@@ -69,7 +69,7 @@ public class LivingBomb : Buff
 ```
 
 Finally, to apply this buff to a unit, all we need to do is:
-```
+```csharp
 var caster = GetTriggerUnit();
 var target = GetSpellTargetUnit();
 var buff = new TestBuff(caster, target);

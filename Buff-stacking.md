@@ -6,7 +6,7 @@ This is achieved by supplying the `Add` method with a `StackBehaviour`. The foll
 * **StackPlayer** - Will stack with all instances of itself cast by the same player
 
 If the stack behaviour is anything except `None`, what will happen is that it will iterate over all buffs already on the target, and find buffs with the same type as the one being applied. When it finds one, it invokes the `OnStack` method of the buff currently applied to the target. The `OnStack` method can then be used to further customise what should happen on a stack attempt. For example, this is the default implementation:
-```
+```csharp
 public override StackResult OnStack(Buff newStack)
 {
 	Stacks += newStack.Stacks;

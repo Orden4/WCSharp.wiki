@@ -6,26 +6,25 @@ The missile system offers the following features:
 * Can be extended with custom code on events such as impact or collision to perform any desired behaviour
 
 # Type overview
+There are 5 missile types defined that each behave in a different manner. You can use any given type based on the trajectory that you want your missile to fly. Currently, the following types of missiles exist:
+* **[[BasicMissile|Missile-basic]]** -- This is the most basic missile type. A simple location/unit A to location/unit B with an optional arc.
+* **[[CurveMissile|Missile-curve]]** -- In this class you can combine the arc with a curve. What this means is that you can make the arc go e.g. sideways or diagonal. For example, setting Arc = 0.3f and Curve = 90 will give you a boomerang! Note that if you do not use the Curve property, you should use BasicMissile instead, as it offers the same functionality at much greater performance.
+* **[[HomingMissile|Missile-homing]]** -- This is a missile that homes in on targets by travelling at a fixed speed and turning at a fixed rate. This essentially gives you a missile that you can side step to dodge, but will attempt to correct its course to ensure it hits. If it misses, it will turn around and attempt again (note that it can get stuck going in circles).
+* **[[MomentumMissile|Missile-momentum]]** -- This is a missile that homes in on targets by accelerating towards the target at a fixed acceleration speed. It will attempt to make intelligent adjustments to its course by essentially "overcompensating" in the direction that the target is, compared to the direction that it is currently flying at. If it misses, it will decelerate and go in the opposite direction.
+* **[[OrbitalMissile|Missile-orbital]]** -- This is a missile that will orbit the given target unit or location. The speed can be set either in units per second, or orbital period.
 
-Currently, the following types of missiles exist:  
-- BasicMissile -- This is the most basic missile type. A simple location/unit A to location/unit B with an optional arc.
-- CurveMissile -- In this class you can combine the arc with a curve. What this means is that you can make the arc go e.g. sideways or diagonal. For example, setting Arc = 0.3f and Curve = 90 will give you a boomerang! Note that if you do not use the Curve property, you should use BasicMissile instead, as it offers the same functionality at much greater performance.
-- HomingMissile -- This is a missile that homes in on targets by travelling at a fixed speed and turning at a fixed rate. This essentially gives you a missile that you can side step to dodge, but will attempt to correct its course to ensure it hits. If it misses, it will turn around and attempt again (note that it can get stuck going in circles).
-- MomentumMissile -- This is a missile that homes in on targets by accelerating towards the target at a fixed acceleration speed. It will attempt to make intelligent adjustments to its course by essentially "overcompensating" in the direction that the target is, compared to the direction that it is currently flying at. If it misses, it will decelerate and go in the opposite direction.
-- OrbitalMissile -- This is a missile that will orbit the given target unit or location. The speed can be set either in units per second, or orbital period.
-
-# Basics
+# Usage
 
 The missile system is implemented in a manner similar to the buff system. To create any new missile, you will first want to create a new class, and implement one of the missile subtypes. For example, BasicMissile:
-```
+```csharp
 public class TestMissile : BasicMissile
 {
 
 }
 ```
 Next, use the ALT+Enter combination while selecting the class name to create one of the required constructors. The one that you'll want to use will likely change depending on the type of missile that you're firing. Doing so may give you something like this:
-```
-public class TestMissile : Missile
+```csharp
+public class TestMissile : BasicMissile
 {
 	public TestMissile(unit caster, unit target) : base(caster, target)
 	{
@@ -33,8 +32,8 @@ public class TestMissile : Missile
 }
 ```
 Next we can fill some stuff in to create a functional missile:
-```
-public class TestMissile : Missile
+```csharp
+public class TestMissile : BasicMissile
 {
 	public TestMissile(unit caster, unit target) : base(caster, target)
 	{
@@ -51,7 +50,7 @@ public class TestMissile : Missile
 }
 ```
 Finally, to launch this missile, all we need to do is this:
-```
+```csharp
 var caster = GetTriggerUnit();
 var target = GetSpellTargetUnit();
 var missile = new TestMissile(caster, target)

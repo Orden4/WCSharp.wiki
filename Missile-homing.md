@@ -2,7 +2,7 @@ HomingMissile adds the following properties:
 * **TurnRate** - The rate at which the missile can turn in degrees per second.
 * **InitialAngle** - The initial angle in degrees. If left at null, will default to the angle towards the target.
 
-The homing missile is similar to the [[momentum missile|Missile-Momentum]], but instead maintains a constant speed and constantly adjusts its angle such that it attempts to fly towards the target in a straight line. It is limited by this according to its `TurnRate`.
+The homing missile is similar to the [[momentum missile|Missile-momentum]], but instead maintains a constant speed and constantly adjusts its angle such that it attempts to fly towards the target in a straight line. It is limited by this according to its `TurnRate`.
 Note that homing missiles can end up infinitely circling their target, as they do not try to account for the turning circle towards the target when adjusting their angle. For that reason, I recommend creating homing missiles with properties such as a large collision radius, a timed explosion or an increased `ImpactLeeway`.
 
 A basic example of a homing projectile that will home towards the target and explode upon colliding with the first enemy unit in a 250 radius:

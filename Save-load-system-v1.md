@@ -1,5 +1,14 @@
 **IMPORTANT: The save/load system required several properties to be initialised! Please read on!**
 
+The save system is a powerful system that provides the following features:
+* Automatic saving and loading of any number of key-value pairs
+* Supports any number of save slots
+* Automatically handling synchronisation of data
+* Protects save files from tampering via hashcodes, optionally including the playername
+* Supports converting a save to a typed class for easier working with the data
+
+# Configuration
+
 To configure the system, a total of 4 properties on the SaveSystem class need to be configured:
 * Hash1
 * Hash2
@@ -8,20 +17,11 @@ To configure the system, a total of 4 properties on the SaveSystem class need to
 
 For information as to what these should be set to, please refer to the information provided by IntelliSense in Visual Studio.
 
-***
-
-The save system is a powerful system that provides the following features:
-* Automatic saving and loading of any number of key-value pairs
-* Supports any number of save slots
-* Automatically handling synchronisation of data
-* Protects save files from tampering via hashcodes, optionally including the playername
-* Supports converting a save to a typed class for easier working with the data
-
-***
+# Usage
 
 Before attempting to load any files, you need to attach an event listener to `SaveSystem.OnSaveLoaded`. You can simply type `SaveSystem.OnSaveLoaded +=` and then use ALT+Enter to automatically generate the following code:
 
-```
+```csharp
 SaveSystem.OnSaveLoaded += SaveSystem_OnSaveLoaded;
 
 ...
@@ -34,7 +34,7 @@ private static void SaveSystem_OnSaveLoaded(Save save)
 Once we've set up the event listener, we can load a save file via `SaveSystem.Load(player, saveSlot)`. The system will automatically load in the save file, verify its validity, and synchronize it across all players. If no save file is found, or the save file is invalid (e.g. it has been tampered with), the event will produce an empty save file.
 
 Now that we have the Save class, we can use this to retrieve and store data. Note that all data is stored as text, but there are a number of methods to easily retrieve the desired type instead. However, converting the data and checking if the  is still a bit of a hassle to constantly check for keys being present. In order to make this easier, we can use a method to convert the save into a more easily manageable form. For this, we need a new class that extends the `Saveable` class to store our data. An example of this can be found below:
-```
+```csharp
 public class SaveData : Saveable
 {
 	public string HeroNameString { get; set; } = "";

@@ -34,7 +34,7 @@ public class MySave
 	public Dictionary<Hero, HeroData> Heroes { get; set; }
 }
 ```
-With this we already have a powerful structure. With two classes and a single dictionary, we can store level, xp, kills, wins and losses for each hero, without needing to concern ourselves with avoiding name conflicts or anything like that. We're even using the [[DateTime system|DateTime]] to store when the player last played that hero!
+With this we already have a powerful structure. With two classes and a single dictionary, we can store level, xp, kills, wins and losses for each hero, without needing to concern ourselves with avoiding name conflicts or anything like that. We're even using [[WCSharp.DateTime|DateTime]] to store when the player last played that hero!
 We could also store more information outside of the `Heroes` dictionary if we want, but for now lets move on to actually turning this into something we can save and load. The first step is very easy, we just need to make `MySave` extend the `Saveable` class like this:
 
 ```csharp

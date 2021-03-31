@@ -1,8 +1,8 @@
 **Use of this package requires that the compilers IsExportMetadata property is set to true.**
 
-Although probably not directly useful to the average map maker, JsonConvert is a powerful backbone for various other systems such as the [[Save/load|Save-load-system-v2]], [[Sync|Sync-system]] and [[DateTime|DateTime]] systems.
+Although probably not directly useful to the average map maker, JsonConvert is the backbone for various other systems such as [[WCSharp.SaveLoad|Save-load-system-v2]], [[WCSharp.Sync|Sync-system]] and [[WCSharp.DateTime|DateTime]] systems.
 
-The JsonConvert package adds powerful support for serializing and deserializing generic classes into JSON format and back. This is used by the [[Save/load system|Save-load-system]] and [[Sync system|Sync-system]] to easily store or send complex data formats without requiring users to define additional logic.
+WCSharp.JsonConvert allows you to serialize and deserialize generic classes into JSON format and back. This is used by [[WCSharp.SaveLoad|Save-load-system]] and [[WCSharp.Sync|Sync-system]] to easily store or send complex data formats without requiring users to define additional logic.
 
 By using this format, nested data is also supported, for example:
 ```csharp

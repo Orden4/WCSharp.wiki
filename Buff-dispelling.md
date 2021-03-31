@@ -1,4 +1,17 @@
-The buff system can handle dispelling of buffs on a target via the `IsBeneficial` and `BuffTypes` properties. Buff types is a list of strings, allowing you to define buffs with multiple types. These can then be interacted with via the `BuffSystem.Dispel` methods. Additionally, the `OnDispel` handler can be used to create more complex dispel interactions, such as dispel resistance or special actions. All dispelled buffs are also returned, allowing for the dispel to interact with the results as well. To showcase the possibilities, a number of examples are outlined below.
+The buff system can handle dispelling of buffs on a target with matching on the `IsBeneficial` and `BuffTypes` properties. Buff types is a list of strings, allowing you to define buffs with multiple types that will be matched on via the various different `BuffSystem.Dispel` options. Additionally, the `OnDispel` handler can be used to create more complex dispel interactions, such as dispel resistance or special actions. All dispelled buffs are also returned, allowing for the dispel to interact with the results as well. To showcase the possibilities, a number of examples are outlined below.
+
+For a buff to be fully dispelled, it should set its `Stacks` property to 0, and then the system will automatically dispose the buff afterwards. For reference, below is the base implementation of `OnDispel`:
+```csharp
+public int OnDispel(unit dispeller, int dispelCharges)
+{
+	// determine how many stacks can be dispelled
+	var stacksToDispel = Math.Min(Stacks, dispelCharges);
+	// reduce stacks
+	Stacks -= stacksToDispel;
+	// return number of dispel charges used
+	return stacksToDispel;
+}
+```
 
 The below example will dispel up to 3 buffs, and heal the dispelled unit for 100 for each dispelled buff stack:
 ```csharp
