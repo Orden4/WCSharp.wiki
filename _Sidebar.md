@@ -7,8 +7,8 @@
 	* [[PassiveBuff|PassiveBuff]]
 	* [[RollingBuff|RollingBuff]]
 	* [[TickingBuff|TickingBuff]]
-	* [[Stacking|Buff-Stacking]]
-	* [[Dispelling|Buff-Dispelling]]
+	* [[Stacking|Buff-stacking]]
+	* [[Dispelling|Buff-dispelling]]
 	* [[Auras|Auras]]
 * **[[WCSharp.ConstantGenerator|WCSharp.ConstantGenerator]]**
 * **[[WCSharp.DateTime|WCSharp.DateTime]]**
