@@ -1,3 +1,4 @@
+<!-- --- title: AutoBuff -->
 AutoBuff adds the following properties:
 * **IntervalLeft** - The time, in seconds, remaining until the next tick.
 * **Interval** - The time, in seconds, between each tick.
