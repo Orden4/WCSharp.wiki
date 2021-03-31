@@ -1,8 +1,8 @@
 **Use of this package requires that the compilers IsExportMetadata property is set to true.**
 
-Although probably not directly useful to the average map maker, JsonConvert is the backbone for various other systems such as [[WCSharp.SaveLoad|Save-load-system-v2]], [[WCSharp.Sync|Sync-system]] and [[WCSharp.DateTime|DateTime]].
+Although probably not directly useful to the average map maker, JsonConvert is the backbone for various other systems such as [[WCSharp.SaveLoad|WCSharp.SaveLoad-v2]], [[WCSharp.Sync|WCSharp.Sync]] and [[WCSharp.DateTime|WCSharp.DateTime]].
 
-WCSharp.JsonConvert allows you to serialize and deserialize generic classes into JSON format and back. This is used by [[WCSharp.SaveLoad|Save-load-system-v2]] and [[WCSharp.Sync|Sync-system]] to easily store or send complex data formats without requiring users to define additional logic.
+WCSharp.JsonConvert allows you to serialize and deserialize generic classes into JSON format and back. This is used by [[WCSharp.SaveLoad|WCSharp.SaveLoad-v2]] and [[WCSharp.Sync|WCSharp.Sync]] to easily store or send complex data formats without requiring users to define additional logic.
 
 By using this format, nested data is also supported, for example:
 ```csharp
@@ -75,4 +75,4 @@ This will output `{"B":{"D":[{"F":{"-17":{"G":55},"42":{"G":-7}},"E":3.14}],"C":
 
 Note that attributes are not supported, which means that properties are always serialized/deserialized according to their exact property definitions.
 
-For a more Warcraft III related example, you can check out this [[Save/load example|Save-load-example]].
+For a more Warcraft III related example, you can check out this [[Save/load example|SaveLoad-example]].

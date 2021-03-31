@@ -3,7 +3,7 @@ MomentumMissile adds the following properties:
 * **Acceleration** - The acceleration in units per second.
 * **MaximumSpeed** - The maximum speed in units per second.
 
-The momentum missile is similar to the [[homing missile|Missile-homing]], but instead constantly attempts to accelerate towards the target. For example, if a unit blinks behind a momentum missile that is heading straight towards him, the missile will gradually slow down, and eventually turn to fly in the opposite direction. If the unit is fast enough/the missiles acceleration is slow enough, units can also sidestep the projectile, resulting in a similar outcome.
+The momentum missile is similar to the [[homing missile|HomingMissile]], but instead constantly attempts to accelerate towards the target. For example, if a unit blinks behind a momentum missile that is heading straight towards him, the missile will gradually slow down, and eventually turn to fly in the opposite direction. If the unit is fast enough/the missiles acceleration is slow enough, units can also sidestep the projectile, resulting in a similar outcome.
 Internally, it attempts to overcompensate its acceleration angle slightly to better adjust for changes in position by the target. This means that it will typically not accelerate/decelerate at the exact value defined by `Acceleration`, but makes it more reliable in tracking its target.
 
 The below example is a missile that will explode upon either impacting the target or after 5 seconds, dealing 100 damage to all nearby units.

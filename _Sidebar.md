@@ -1,34 +1,34 @@
 * **[[Home|Home]]**
 * **[[WCSharp template|WCSharp-template]]**
-* **[[WCSharp.Buffs v1.x|Buff-system-v1]]**
-* **[[WCSharp.Buffs v2.x|Buff-system-v2]]**
-	* [[AutoBuff|Buff-auto]]
-	* [[BoundBuff|Buff-bound]]
-	* [[PassiveBuff|Buff-passive]]
-	* [[RollingBuff|Buff-rolling]]
-	* [[TickingBuff|Buff-ticking]]
-	* [[Stacking|Buff-stacking]]
-	* [[Dispelling|Buff-dispelling]]
-	* [[Auras|Aura-system]]
-* **[[WCSharp.ConstantGenerator|Constant-generator]]**
-* **[[WCSharp.DateTime|DateTime]]**
-* **[[WCSharp.Dummies|Dummy-system]]**
-* **[[WCSharp.Effects|Effect-system]]**
-* **[[WCSharp.Events|Event-system]]**
-	* [[PeriodicEvents|Periodic-events-system]]
-	* [[PlayerUnitEvents|PlayerUnitEvents-system]]
-* **[[WCSharp.JsonConvert|JsonConvert]]**
+* **[[WCSharp.Buffs v1.x|WCSharp.Buffs-v1]]**
+* **[[WCSharp.Buffs v2.x|WCSharp.Buffs-v2]]**
+	* [[AutoBuff|AutoBuff]]
+	* [[BoundBuff|BoundBuff]]
+	* [[PassiveBuff|PassiveBuff]]
+	* [[RollingBuff|RollingBuff]]
+	* [[TickingBuff|TickingBuff]]
+	* [[Stacking|Buff-Stacking]]
+	* [[Dispelling|Buff-Dispelling]]
+	* [[Auras|Auras]]
+* **[[WCSharp.ConstantGenerator|WCSharp.ConstantGenerator]]**
+* **[[WCSharp.DateTime|WCSharp.DateTime]]**
+* **[[WCSharp.Dummies|WCSharp.Dummies]]**
+* **[[WCSharp.Effects|WCSharp.Effects]]**
+* **[[WCSharp.Events|WCSharp.Events]]**
+	* [[PeriodicEvents|PeriodicEvents]]
+	* [[PlayerUnitEvents|PlayerUnitEvents]]
+* **[[WCSharp.JsonConvert|WCSharp.JsonConvert]]**
 	* [[Supported formats|JsonConvert-supported-formats]]
-* **[[WCSharp.Knockbacks|Knockback-system]]**
-* **[[WCSharp.Lightnings|Lightning-system]]**
-* **[[WCSharp.Missiles|Missile-system]]**
-	* [[BasicMissile|Missile-basic]]
-	* [[CurveMissile|Missile-curve]]
-	* [[HomingMissile|Missile-homing]]
-	* [[MomentumMissile|Missile-momentum]]
-	* [[OrbitalMissile|Missile-orbital]]
-* **[[WCSharp.SaveLoad v1.x|Save-load-system-v1]]**
-* **[[WCSharp.SaveLoad v2.x|Save-load-system-v2]]**
-	* [[Example|Save-load-example]]
-* **[[WCSharp.Shared|Utils]]**
-* **[[WCSharp.Sync|Sync-system]]**
+* **[[WCSharp.Knockbacks|WCSharp.Knockbacks]]**
+* **[[WCSharp.Lightnings|WCSharp.Lightnings]]**
+* **[[WCSharp.Missiles|WCSharp.Missiles]]**
+	* [[BasicMissile|BasicMissile]]
+	* [[CurveMissile|CurveMissile]]
+	* [[HomingMissile|HomingMissile]]
+	* [[MomentumMissile|MomentumMissile]]
+	* [[OrbitalMissile|OrbitalMissile]]
+* **[[WCSharp.SaveLoad v1.x|WCSharp.SaveLoad-v1]]**
+* **[[WCSharp.SaveLoad v2.x|WCSharp.SaveLoad-v2]]**
+	* [[Example|SaveLoad-example]]
+* **[[WCSharp.Shared|WCSharp.Shared]]**
+* **[[WCSharp.Sync|WCSharp.Sync]]**

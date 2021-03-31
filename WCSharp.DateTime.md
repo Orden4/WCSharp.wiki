@@ -12,7 +12,7 @@ If we want a timestamp that is safe to use under all circumstances, we need a ti
 # Synchronization
 Synchronization of time is performed via the `WcDateTime.GetCurrentTime` method. Since retrieving a synchronised time is a process that cannot be instantly completed, a callback must be supplied which will receive the WcDateTime once it has been calculated.
 
-Behind the scenes, the times of all players retrieved individually and collected using [[WCSharp.Sync|Sync-system]], after which a synchronised time is decided via the supplied `DateTimeSyncMethod` enum. The following methods are supported for this:
+Behind the scenes, the times of all players retrieved individually and collected using [[WCSharp.Sync|WCSharp.Sync]], after which a synchronised time is decided via the supplied `DateTimeSyncMethod` enum. The following methods are supported for this:
 * **Earliest** - Picks the earliest time among all players.
 * **Latest** - Picks the latest time among all players.
 * **Average** - Picks the average time of all players.

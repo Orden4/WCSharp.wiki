@@ -66,4 +66,4 @@ public class Orbital : OrbitalMissile
 }
 ```
 
-Please see [[Utils|Utils]] for an explanation regarding the IterateWithRemoval method.
+Please see [[Utils|WCSharp.Shared]] for an explanation regarding the IterateWithRemoval method.

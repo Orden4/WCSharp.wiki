@@ -66,4 +66,4 @@ public class TestTrigger : IPeriodicAction
 ```
 
 # PeriodicDisposableTrigger
-An alternative to `IPeriodicAction/PeriodicTrigger` is `IPeriodicDisposableAction/PeriodicDisposableTrigger`. These two essentially work the same, but add an additional `Dispose` method to every IPeriodicDisposableAction that is automatically invoked after `Active` is set to false. This alternative is used by, for example, [[WCSharp.Missiles|Missile-system]] to clean up the special effect and perform other required actions.
+An alternative to `IPeriodicAction/PeriodicTrigger` is `IPeriodicDisposableAction/PeriodicDisposableTrigger`. These two essentially work the same, but add an additional `Dispose` method to every IPeriodicDisposableAction that is automatically invoked after `Active` is set to false. This alternative is used by, for example, [[WCSharp.Missiles|WCSharp.Missiles]] to clean up the special effect and perform other required actions.

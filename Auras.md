@@ -4,7 +4,7 @@ The aura system offers the following features:
 * Auras are bound to a specific buff to make it easier to work with
 
 # Usage
-Creating an aura requires 2 classes to be created. First is the buff, which should extend the base Buff class. So you can use e.g. [[AutoBuff|Buff-auto]], [[BoundBuff|Buff-bound]], etc., in this example we'll use BoundBuff so we can get a tooltip as well:
+Creating an aura requires 2 classes to be created. First is the buff, which should extend the base Buff class. So you can use e.g. [[AutoBuff|AutoBuff]], [[BoundBuff|BoundBuff]], etc., in this example we'll use BoundBuff so we can get a tooltip as well:
 ```csharp
 using WCSharp.Buffs;
 using static War3Api.Common;

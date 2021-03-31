@@ -2,7 +2,7 @@
 
 This page illustrates a more complex example of how you may want to save/load data in a map, and showcases the strength of WCSharp's save/load system.
 
-In this case, we will design a save file for a hero survival map. Each hero will have its own progression that is individually tracked. Since the save/load system is backed by the [[JsonConvert|JsonConvert]] package, we can save nested data, as well as dictionary structures. This allows us to very easily create a structure with which we can save separate data for all heroes.
+In this case, we will design a save file for a hero survival map. Each hero will have its own progression that is individually tracked. Since the save/load system is backed by the [[JsonConvert|WCSharp.JsonConvert]] package, we can save nested data, as well as dictionary structures. This allows us to very easily create a structure with which we can save separate data for all heroes.
 To start off, lets define an enum with 3 heroes that the player:
 ```csharp
 public enum Hero
@@ -34,7 +34,7 @@ public class MySave
 	public Dictionary<Hero, HeroData> Heroes { get; set; }
 }
 ```
-With this we already have a powerful structure. With two classes and a single dictionary, we can store level, xp, kills, wins and losses for each hero, without needing to concern ourselves with avoiding name conflicts or anything like that. We're even using [[WCSharp.DateTime|DateTime]] to store when the player last played that hero!
+With this we already have a powerful structure. With two classes and a single dictionary, we can store level, xp, kills, wins and losses for each hero, without needing to concern ourselves with avoiding name conflicts or anything like that. We're even using [[WCSharp.DateTime|WCSharp.DateTime]] to store when the player last played that hero!
 We could also store more information outside of the `Heroes` dictionary if we want, but for now lets move on to actually turning this into something we can save and load. The first step is very easy, we just need to make `MySave` extend the `Saveable` class like this:
 
 ```csharp
@@ -50,7 +50,7 @@ We don't need to add anything else, just adding the `: Saveable` will add all we
 
 Now in order to easily interact with all our saves, lets create a static class to manage them that other components can easily reach:
 ```csharp
-using Systems.Collections.Generic;
+using System.Collections.Generic;
 using WCSharp.SaveLoad;
 using WCSharp.Util;
 
@@ -62,7 +62,7 @@ public static class SaveManager
 	public static void Initialize()
 	{
 		// Do not just copy/paste these options, you should pick your own hash and salt values
-		// You can use intelliSense to get more information about the options
+		// You can use IntelliSense to get more information about the options
 		// Just know that Hash1, Hash2, Salt and SaveFolder are required
 		saveSystem = new SaveSystem<MySave>(new SaveSystemOptions
 		{
