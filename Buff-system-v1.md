@@ -5,8 +5,7 @@ The buff system offers the following features:
 * Supports various events such as OnTick or OnExpire.
 * Supports dispelling based on custom buff types.
 
-***
-
+# Usage
 For every buff that you want to use, you need to create a new class that extends the Buff abstract class.
 
 You'll want to create a class like this:

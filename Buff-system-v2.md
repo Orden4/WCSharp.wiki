@@ -7,10 +7,7 @@ The buff system offers the following features:
 * Optionally handles periodic damage/healing ticks.
 * Optionally handles binding to in-game buffs (e.g. for tooltips).
 
-***
-
 # System
-
 The buff system has several features for easily interacting with buffs contained in the system:
 * When adding buffs to the system, the `Add` method can be supplied with additional information to handle stacking as desired for that specific buff. For more information, see [[Buff stacking|Buff-stacking]].
 * All buffs that are on a specific unit can be efficiently retrieved using the `GetBuffsOnUnit` method.

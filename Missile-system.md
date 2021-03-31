@@ -14,7 +14,6 @@ There are 5 missile types defined that each behave in a different manner. You ca
 * **[[OrbitalMissile|Missile-orbital]]** -- This is a missile that will orbit the given target unit or location. The speed can be set either in units per second, or orbital period.
 
 # Usage
-
 The missile system is implemented in a manner similar to the buff system. To create any new missile, you will first want to create a new class, and implement one of the missile subtypes. For example, BasicMissile:
 ```csharp
 public class TestMissile : BasicMissile

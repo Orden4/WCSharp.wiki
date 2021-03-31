@@ -8,7 +8,6 @@ The save system is a powerful system that provides the following features:
 * Supports converting a save to a typed class for easier working with the data
 
 # Configuration
-
 To configure the system, a total of 4 properties on the SaveSystem class need to be configured:
 * Hash1
 * Hash2
@@ -18,7 +17,6 @@ To configure the system, a total of 4 properties on the SaveSystem class need to
 For information as to what these should be set to, please refer to the information provided by IntelliSense in Visual Studio.
 
 # Usage
-
 Before attempting to load any files, you need to attach an event listener to `SaveSystem.OnSaveLoaded`. You can simply type `SaveSystem.OnSaveLoaded +=` and then use ALT+Enter to automatically generate the following code:
 
 ```csharp

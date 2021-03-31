@@ -8,7 +8,6 @@ The lightning system offers the following features:
 * Supports both lightning effects that last a pre-determined duration, or until cancelled.
 
 # Usage
-
 The lightning system is similar in use to the Knockback system, in that you simply need to create a new Lightning object, and then add it to the system using `LightningSystem.Add(<lightning>)`.
 
 The lightning system however, features a lot more customisable properties, many of which you'll want to set before adding it to the system. For example, a typical use of the lightning system will look like this:

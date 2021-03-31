@@ -8,7 +8,6 @@ The PlayerUnitEvents system is a powerful system to replace the native `playerun
 * Do you want to filter events by something not provided by default? No problem! You can register your own custom event filters. Their performance is exactly the same as events that are provided by default.
 
 # Usage
-
 This system is used by registering/unregistering events and actions. This is done with the following methods:
 * `PlayerUnitEvents.Register(PlayerUnitEvent, action)` - Will invoke the given action when the given event fires.
 * `PlayerUnitEvents.Register(PlayerUnitEvent, action, filterTypeId)` - Will invoke the given action when the given event fires, filtered by the type id supplied. Explanations for what the type means in correlation to each event is typically intuitive to the name of the event, and further explanations are supplied by IntelliSense in Visual Studio.

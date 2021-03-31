@@ -7,9 +7,8 @@ The save system is a powerful system that provides the following features:
 * Protects save files from tampering via hashcodes, optionally including the playername
 * Each save system is its own instance, allowing multiple save formats and systems to be active on a single map
 
-***
-
-This new version of WCSharp's Save/Load system is backed by the [[JsonConvert|JsonConvert]] package, allowing it to save generic and complex data structures, including nested structures. The full scale of just what you can save is better explained in [[JsonConvert's supported formats|JsonConvert-supported-formats]] and the [[Save/load example|Save-load-example]].
+# Usage
+Version 2 of WCSharp.SaveLoad is backed by [[WCSharp.JsonConvert|JsonConvert]] package, allowing it to save generic and complex data structures, including nested structures. The full scale of just what you can save is better explained in [[JsonConvert's supported formats|JsonConvert-supported-formats]] and the [[Save/load example|Save-load-example]].
 
 Along with adding the capability of saving virtually any data structure, v2 also allows for the management of multiple save systems. Why is this useful? Well, using it you can interact with a variety of different saves within a single map, so that you can e.g. have a save file that is for the specific map, but also a save file that is shared between multiple maps.
 

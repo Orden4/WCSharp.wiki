@@ -1,6 +1,6 @@
 **Use of this package requires that the compilers IsExportMetadata property is set to true.**
 
-Although probably not directly useful to the average map maker, the sync system is a powerful backbone for [[WCSharp.SaveLoad|Save-load-system-v2]] and [[WCSharp.DateTime|DateTime]] systems.
+Although probably not directly useful to the average map maker, the sync system is a powerful backbone for [[WCSharp.SaveLoad|Save-load-system-v2]] and [[WCSharp.DateTime|DateTime]].
 
 The sync system makes it trivial to send generic and complex data structures between players. For example, [[WCSharp.SaveLoad|Save-load-system-v2]] loads saves from local data, and then has to synchronise this between players. Originally, sync data is limited to strings of 255 characters. Combined with there not being a standard conversion format, this often led to cumbersome custom methods for syncing data.
 The first giant improvement to this that is made by the sync system is that it uses the [[WCSharp.JsonConvert|JsonConvert]] package to (de)serialize generic and complex data structures, removing the process of defining custom methods of sending/parsing data for the user. Furthermore, it automatically splits up the data into packets, similar to how the internet works, so that it can send data of any size.

@@ -9,5 +9,4 @@ A number of convenience methods are defined to make mapmaking easier. Below is a
 * Util provides various convenience methods for things such as calculating the distance/angle between points, or handling floating text.
 
 ### IterateWithRemoval
-
 This method within ListExtensions deserves a special mention, as it implements behaviour to iterate a list and remove items from it as-you-go. In normal C#, this can be easily implemented with a for-loop, but due to quirks of the C# to Lua transpilation process the standard way of doing this breaks. There are various ways around this, the easiest approach being to use a separate list instead, but that eats performance. This extension method instead provides an easy-to-use generic means of iterating any list with in-between removals via a while loop, making it better for performance.
