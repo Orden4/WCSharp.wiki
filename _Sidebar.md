@@ -12,7 +12,7 @@
 * **[[WCSharp.DateTime|DateTime]]**
 * **[[WCSharp.Dummies|Dummy-system]]**
 * **[[WCSharp.Effects|Effect-system]]**
-* **[[WCSharp.Events|Event-system]**
+* **[[WCSharp.Events|Event-system]]**
 	* [[PeriodicEvents|Periodic-events-system]]
 	* [[PlayerUnitEvents|PlayerUnitEvents-system]]
 * **[[WCSharp.JsonConvert|JsonConvert]]**
