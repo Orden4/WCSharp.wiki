@@ -16,7 +16,7 @@ To calculate the angle of the knockback, you can use the `AngleBetweenPoints` me
 | Angle | The angle of the knockback in degrees. |
 | Speed | The distance traversed per tick (0.03125). |
 | SpeedDropoff | The amount of speed lost per tick (0.03125). |
-| Effect1 | This effect will be spawned every 0.125 seconds on the target using Effect1AttachmentPoint. |
-| Effect1 | This effect will be spawned every second on the target using Effect2AttachmentPoint. |
+| Effect1 | This effect will be spawned every 1.0 seconds on the target using Effect1AttachmentPoint. |
+| Effect2 | This effect will be spawned every 0.125 seconds on the target using Effect2AttachmentPoint. |
 | Effect1AttachmentPoint | The attachment point to use for Effect1. |
 | Effect2AttachmentPoint | The attachment point to use for Effect2. |
