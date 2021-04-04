@@ -1,3 +1,11 @@
+# Installation
+If you're totally new to mapmaking in C#, you'll need to download and install Visual Studio 2019 first. You can simply download the Community version.
+If you already have Visual Studio installed, note that WCSharp is built for .NET 5 and requires v16.8 or higher.
+When installing visual studio, select the following workloads:
+* Desktop & Mobile > .NET Desktop development
+* Other Toolsets > .NET Core cross-platform development
+
+# Teplate
 A map template is available for download [here](https://mega.nz/folder/m8IiiBRJ#y6RGS4ppXMuo1fi5Z2yjLw). This template comes with a Launcher project that will compile your map, a Source project that you can add your map code to, and a default WarCraft III map file containing only the dummy unit type that is required by [[WCSharp.Dummies|WCSharp.Dummies]].
 
 Before launching the project, ensure that the Warcraft III executable path is correctly defined in `Launcher/app.config`. Aside from that, this map template should work out-of-the-box. All you need to do after opening it up in Visual Studio is right click on the "Launcher" project, select "Set as Startup Project", and execute the project (F5).
