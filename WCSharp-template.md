@@ -1,6 +1,7 @@
 # Installation
-If you're totally new to mapmaking in C#, you'll need to download and install Visual Studio 2019 first. You can simply download the Community version.
+If you're totally new to mapmaking in C#, you'll need to download and install Visual Studio 2019 first. You can simply download the Community version.  
 If you already have Visual Studio installed, note that WCSharp is built for .NET 5 and requires v16.8 or higher.
+
 When installing visual studio, select the following workloads:
 * Desktop & Mobile > .NET Desktop development
 * Other Toolsets > .NET Core cross-platform development
