@@ -1,7 +1,6 @@
 * **[[Home|Home]]**
 * **[[WCSharp template|WCSharp-template]]**
-* **[[WCSharp.Buffs v1.x|WCSharp.Buffs-v1]]**
-* **[[WCSharp.Buffs v2.x|WCSharp.Buffs-v2]]**
+* **[[WCSharp.Buffs|WCSharp.Buffs]]**
 	* [[AutoBuff|AutoBuff]]
 	* [[BoundBuff|BoundBuff]]
 	* [[PassiveBuff|PassiveBuff]]

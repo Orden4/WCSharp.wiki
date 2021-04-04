@@ -30,6 +30,7 @@ The following properties are defined on `SaveSystemOptions`:
 | SaveFolder | May not be empty. The folder in which to store the saves. |
 | BindSavesToPlayerName | Whether saves are bound to the name of the player. If true, saves will have the player name contained in the filename, and upon loading this will be matched with the current player's name. |
 | Suffix | Optional. The given string will be added to the filename of any save stored. |
+| Base64Provider | Optional. The save is encoded in Base64, if you want, you can provide a custom Base64 provider to effectively scramble the save. This does not change much in terms of protection, but makes it harder for people to inspect save files. |
 
 More information on these properties can be found through IntelliSense within Visual Studio.
 

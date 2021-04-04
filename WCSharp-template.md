@@ -8,5 +8,16 @@ Here are a number of other useful features contained in the map template:
 * The Launcher project contains an app.config file which contains a "wc3exe" key that you should configure to lead to your Warcraft III executable. The .gitignore file is set to ignore this file, allowing every person working on your map to define their own app.config file and set their own executable location.
 * The Source project contains a reference to war3map.lua in case you want to inspect the transpiled code.
 * Upon starting the Launcher, you'll be provided with a few options. One of these is to generate constants. This is done via the [[WCSharp.ConstantGenerator|WCSharp.ConstantGenerator]] package. Choosing this option will cause it to read a number of files and generate appropriate constant files. Follow the link for more details.
+* Has the IsExportMetadata property of the compiler set to true so that [[WCSharp.DateTime]], [[WCSharp.JsonConvert|WCSharp.JsonConvert]], [[WCSharp.SaveLoad|WCSharp.SaveLoad-v2]] and [[WCSharp.Sync|WCSharp.Sync]] will work.
 
-Lastly, before using the WCSharp template, I always recommend checking for updates, as the package references in the template are not guaranteed to be the most up to date. To do so, right click on either the "Launcher" or "Source" project and select "Manage NuGet Packages", then select "Updates" and you will find an overview of packages for which there are updates available.
+# Updating
+
+Before using the WCSharp template, I always recommend checking for updates, as the package references in the template are not guaranteed to be the most up to date. To do so, right click on either the "Launcher" or "Source" project and select "Manage NuGet Packages" to open the NuGet Package Manager. From here you can manage the packages that your project uses, including updating or uninstalling them.
+
+# Map setup
+The WCSharp template comes with an empty map already, but in case you want to set up a new one, the process is quick:
+1. Open the WCSharp template map. You can open it by simply dragging the source.w3x folder onto the Warcraft III Editor.
+2. Go to the unit editor and copy the Dummy unit
+3. Create a new map as you like and paste the Dummy unit into it
+4. Go to Scenario > Map Options and set Script Language to Lua.
+5. Save the map as Warcraft III Scenario Folder - Expansion

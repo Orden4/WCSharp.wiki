@@ -6,7 +6,7 @@ As a result, even if we can retrieve the current time, DateTime and TimeSpan can
 This is where WCSharp.DateTime comes in, as it recreates both DateTime and TimeSpan in a Warcraft III/Lua compliant fashion. As such, for the most part I recommend reading the official documentation on [DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=net-5.0) and [TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/system.timespan?view=net-5.0) if you want more basic information on their functionality.
 
 # Local time
-Getting a players local time is very easy to retrieve, simply use `WcDateTime.LocalTime`. However, note that this is only the time for the local player! If you're confused about what I'm saying, then you definitely don't want to use this. The local time is different for each player, and using it recklessly will result in a desync.
+Getting a players local time is very easy to retrieve, simply use `WcDateTime.LocalTime` or `WcDateTime.LocalTimeUtc`. However, note that this is only the time for the local player! If you're confused about what I'm saying, then you definitely don't want to use this. The local time is different for each player, and using it recklessly will result in a desync.
 If we want a timestamp that is safe to use under all circumstances, we need a timestamp that is the same for all players: a synchronised time.
 
 # Synchronization
