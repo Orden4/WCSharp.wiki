@@ -1,6 +1,6 @@
 * **[[Home|Home]]**
 * **[[WCSharp template|WCSharp-template]]**
-* **[[Upgrading to War3Net v5.x|Upgrading-to-War3Net-v5.x]]
+* **[[Upgrading to War3Net v5.x|Upgrading-to-War3Net-v5.x]]**
 * **[[WCSharp.Buffs|WCSharp.Buffs]]**
 	* [[AutoBuff|AutoBuff]]
 	* [[BoundBuff|BoundBuff]]
