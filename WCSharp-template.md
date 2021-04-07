@@ -30,3 +30,8 @@ The WCSharp template comes with an empty map already, but in case you want to se
 3. Create a new map as you like and paste the Dummy unit into it
 4. Go to Scenario > Map Options and set Script Language to Lua.
 5. Save the map as Warcraft III Scenario Folder - Expansion
+
+# Changelog
+**April 7, 2021**
+- Fixed an issue where not all imports were being included
+- Updated dependencies
