@@ -30,5 +30,6 @@
 * **[[WCSharp.SaveLoad v1.x|WCSharp.SaveLoad-v1]]**
 * **[[WCSharp.SaveLoad v2.x|WCSharp.SaveLoad-v2]]**
 	* [[Example|SaveLoad-example]]
+	* [[Storage space|SaveLoad-storage-space]]
 * **[[WCSharp.Shared|WCSharp.Shared]]**
 * **[[WCSharp.Sync|WCSharp.Sync]]**
