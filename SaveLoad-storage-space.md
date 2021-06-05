@@ -19,7 +19,7 @@ Raising this limit is not hard, however. By default, the following IDs are defin
 ```
 You can extend this list by calling `SaveSystem<MySaveable>.AddAbilityId(<integer>);`. You can use [this page](https://ubershmekel.github.io/fourcc-to-text/) to get the integer values of ability codes, or alternatively just use the built-in `FourCC` method.
 
-The default list is a number of Human abilities, and for everyone's convenience I've included the remaining Human abilities below. Simply replace `<MySaveable>` with whatever Saveable implementation you are using. If you need even more, I recommend starting from Orc abilities and continueing in the same manner.
+The default list is a number of Human abilities, and for everyone's convenience I've included the remaining Human abilities below. Simply replace `<MySaveable>` with whatever Saveable implementation you are using. If you need even more, I recommend starting from Orc abilities and continuing in the same manner.
 
 **Note: Only use abilities which have a tooltip! Abilities such as "Berserker Upgrade" (Sbsk) will NOT work!** WCSharp.SaveLoad 2.0.2 and later will attempt to detect when this occurs, but this detection will likely not work on non-English clients.
 
