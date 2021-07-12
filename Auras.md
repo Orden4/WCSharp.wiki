@@ -4,12 +4,12 @@ The aura system offers the following features:
 * Auras are bound to a specific buff to make it easier to work with
 
 # Usage
-Creating an aura requires 2 classes to be created. First is the buff, which should extend the base Buff class. So you can use e.g. [[AutoBuff|AutoBuff]], [[BoundBuff|BoundBuff]], etc., in this example we'll use BoundBuff so we can get a tooltip as well:
+Creating an aura requires 2 classes to be created. The first thing we need is the buff to be applied. For this, you should use AuraBoundBuff, which is a small extension of [[BoundBuff|BoundBuff]] that will help ensure that the auras will stack in a manner similar to default auras. Furthermore, it will ensure that the `Stacks` property is set to the number of aura bearers applying the buff.
 ```csharp
 using WCSharp.Buffs;
 using static War3Api.Common;
 
-public class MyBuff : BoundBuff
+public class MyBuff : AuraBoundBuff
 {
 	public MyBuff(unit caster, unit target) : base(caster, target)
 	{
