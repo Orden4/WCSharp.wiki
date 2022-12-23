@@ -9,7 +9,7 @@ When installing visual studio, select the following workloads:
 # Template
 A map template is available for download [here](https://mega.nz/folder/m8IiiBRJ#y6RGS4ppXMuo1fi5Z2yjLw). This template comes with a Launcher project that will compile your map, a Source project that you can add your map code to, and a default WarCraft III map file containing only the dummy unit type that is required by [[WCSharp.Dummies|WCSharp.Dummies]].
 
-If you are not interested in some or all of the WCSharp packages, the fastest way to remove them is by simplying opening the `Source/Source.csproj` file and removing all the lines along the lines of `<PackageReference Include="WCSharp.Buffs" Version="2.0.0" />`. Alternatively, use the NuGet Package Manager described in the below "Updating" section. Do NOT remove War3Api.
+If you are not interested in some or all of the WCSharp packages, the fastest way to remove them is by simplying opening the `Source/Source.csproj` file and removing all the lines along the lines of `<PackageReference Include="WCSharp.Buffs" Version="x.y.z" />`. Alternatively, use the NuGet Package Manager described in the below "Updating" section. Do NOT remove War3Api.
 
 Before launching the project, ensure that the Warcraft III executable path is correctly defined in `Launcher/app.config`. Aside from that, this map template should work out-of-the-box. All you need to do after opening it up in Visual Studio is right click on the "Launcher" project, select "Set as Startup Project", and execute the project (F5).
 
@@ -34,6 +34,10 @@ The WCSharp template comes with an empty map already, but in case you want to se
 5. Save the map as Warcraft III Scenario Folder - Expansion
 
 # Changelog
+**December 23, 2022**
+- Upgraded to .NET 6
+- Updated dependencies
+
 **April 7, 2021**
 - Fixed an issue where not all imports were being included
 - Updated dependencies

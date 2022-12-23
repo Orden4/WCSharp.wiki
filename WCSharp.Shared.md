@@ -14,3 +14,18 @@ This method within ListExtensions deserves a special mention, as it implements b
 ### Lua/LuaTable
 These two classes exist to make it a bit easier for WCSharp to interact with Lua directly. In all likelihood, you want to ignore this. But, if you are a package developer yourself, I can strongly recommend looking into it.  
 Throughout the development of WCSharp, I've had to deal with a lot of issues surrounding executing raw Lua code from a package, and the way I've solved it ended up working incredibly well. In the end it was an incredibly simple approach, but it took me a long time to get there. So by all means, learn from the code there and don't suffer like I did.
+
+### FastUtil
+As of v2.1, a `FastUtil` class is defined alongside `Util`. However, unless you're desperate for performance, you can just ignore this.  
+The `FastUtil` methods will inline their calls for maximum performance. However, because of the way this is done, some arguments supplied to its methods should be computed in advance. See IntelliSense to determine which arguments require this. Example:
+
+```csharp
+// GOOD
+var unit = GetTriggerUnit();
+var angle = AngleBetweenPoints(unit, 0, 0);
+
+// BAD
+var angle = AngleBetweenPoints(GetTriggerUnit(), 0, 0);
+```
+
+Additionally, any methods not present in `FastUtil` are either not able to be inlined, or are already inlined by default (as no argument has the above problem).

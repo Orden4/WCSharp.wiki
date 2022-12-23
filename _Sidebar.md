@@ -1,5 +1,6 @@
 * **[[Home|Home]]**
 * **[[WCSharp template|WCSharp-template]]**
+* **[[Release notes|Release-notes]]**
 * **[[Upgrading to War3Net v5.x|Upgrading-to-War3Net-v5.x]]**
 * **[[WCSharp.Buffs|WCSharp.Buffs]]**
 	* [[AutoBuff|AutoBuff]]
@@ -16,7 +17,8 @@
 * **[[WCSharp.Effects|WCSharp.Effects]]**
 * **[[WCSharp.Events|WCSharp.Events]]**
 	* [[PeriodicEvents|PeriodicEvents]]
-	* [[PlayerUnitEvents|PlayerUnitEvents]]
+	* [[PlayerUnitEvents v2.1|PlayerUnitEvents]]
+	* [[PlayerUnitEvents v2.0|PlayerUnitEvents-v2.0]]
 * **[[WCSharp.JsonConvert|WCSharp.JsonConvert]]**
 	* [[Supported formats|JsonConvert-supported-formats]]
 * **[[WCSharp.Knockbacks|WCSharp.Knockbacks]]**
