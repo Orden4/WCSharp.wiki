@@ -1,5 +1,3 @@
-# Release notes
-
 ### 2022-12-23
 - Start of this documentation.
 - Upgraded all packages to 2.1.0.

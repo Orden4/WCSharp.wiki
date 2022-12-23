@@ -1,4 +1,4 @@
-** This is for the old (v2.x) version of WCSharp.Events. For the v2.1+ version, see [[this page|PlayerUnitEvents]]. **
+**This is for the old (v2.x) version of WCSharp.Events. For the v2.1+ version, see [[this page|PlayerUnitEvents]].**
 
 # Description
 The PlayerUnitEvents system is a powerful system to replace the native `playerunitevent` events, with a focus on improving performance. It offers the following features:
