@@ -81,15 +81,22 @@ public static class SaveManager
 		}
 	}
 	
-	public static void SaveManager_OnSaveLoaded(MySave save, bool isEmptySave)
+	public static void SaveManager_OnSaveLoaded(MySave save, LoadResult loadResult)
 	{
 		SavesByPlayer[save.GetPlayer()] = save;
-		if (isEmptySave)
+		
+		// If the load result is anything except success, the save will be a newly created object
+		if (loadResult != LoadResult.Success)
 		{
-			// You can also set the default value of the property to this, if you want
+			// You can also just set the default value of the property to this.
 			// This is just to illustrate why you may want to know when it is an empty save,
 			// as then things like the heroes dictionary will not be created or filled.
 			save.Heroes = new Dictionary<Hero, HeroData>();
+		}
+		// Extension method for determining whether the load result is any of the failed states
+		if (loadResult.Failed())
+		{
+			Console.WriteLine("An existing save failed to load correctly!");
 		}
 	}
 	

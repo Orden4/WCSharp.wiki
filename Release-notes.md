@@ -1,9 +1,20 @@
-### 2022-12-23
-- Start of this documentation.
-- Upgraded all packages to 2.1.0.
-- Upgraded to .NET 6.
-- WCSharp.Events has had its player unit events rewritten to improve clarity, support single-source events and support listening to the same event multiple times.
+## 2022-12-24
+#### WCSharp.Json
+* Removed a leftover debug output
+* Fixed HashSets with primitive values not serialising correctly
+* Fixed Dictionaries not serialising correctly after a [CSharpLua update](https://github.com/yanghuan/CSharp.lua/commit/ae3b3633577fe25678dbc299171fed7331a3416c)
 
-### Prior updates
+#### WCSharp.SaveLoad
+OnSaveLoaded now returns an enum indicating the state of the save loaded instead of just a boolean. Previously it wasn't possible to determine whether a new save was returned because it failed to load an existing save, or whether the player simply had no save file. This value can now be used to determine that, so that you can potentially warn a player whose save failed to load that continuing to play will cause their save file to be reset.
+
+## 2022-12-23
+* Start of this documentation.
+* Upgraded all packages to 2.1.0.
+* Upgraded to .NET 6.
+
+#### WCSharp.Events
+Player unit events rewritten to improve clarity, support single-source events and support listening to the same event multiple times.
+
+## Prior updates
 Version 1.x were the early single-package version, with a special WCSharp.SaveLoad v1.4 for backwards compatibility with old saves.
 Version 2.0.x were split-package versions for .NET 5.
