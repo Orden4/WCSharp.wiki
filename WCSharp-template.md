@@ -34,6 +34,9 @@ The WCSharp template comes with an empty map already, but in case you want to se
 5. Save the map as Warcraft III Scenario Folder - Expansion
 
 # Changelog
+**December 31, 2022**
+- Updated dependencies to fix an error with how interpolated strings were being decompiled. See [this issue](https://github.com/Orden4/WCSharp/issues/7) for more information.
+
 **December 23, 2022**
 - Upgraded to .NET 6
 - Updated dependencies
