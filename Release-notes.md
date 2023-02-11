@@ -8,6 +8,7 @@
 
 #### WCSharp.SaveLoad
 * Fixed multiple SaveLoad systems of the same generic type firing each others event handlers. Meaning, if you create two instances of `SaveSystem<MySave>` and try to load a save on one of them, only the one that you're loading from will fire its event, instead of both.
+* Fixed the HashCode comparing the HashCode that it uses to verify save integrity by re-serializing the save file instead of just taking the save string as-is. This could cause it to believe that the save was tampered with if the class file was changed, or if it used dictionaries/hashsets with no guaranteed order.
 
 ## 2022-12-24
 #### WCSharp.Json
