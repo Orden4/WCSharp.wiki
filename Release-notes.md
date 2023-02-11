@@ -1,3 +1,14 @@
+## 2023-02-11
+#### WCSharp.DateTime
+* Fixed the `==`, `!=`, `>`, `>=`, `<` and `<=` operators for WcDateTime and WcTimeSpan not handling null values correctly.
+* Fixed `CompareTo` for WcDateTime and WcTimeSpan not handling null values correctly.
+
+#### WCSharp.Shared
+* Fixed the `==` and `!=` operators for Point and Rectangle not handling null values correctly.
+
+#### WCSharp.SaveLoad
+* Fixed multiple SaveLoad systems of the same generic type firing each others event handlers. Meaning, if you create two instances of `SaveSystem<MySave>` and try to load a save on one of them, only the one that you're loading from will fire its event, instead of both.
+
 ## 2022-12-24
 #### WCSharp.Json
 * Removed a leftover debug output
