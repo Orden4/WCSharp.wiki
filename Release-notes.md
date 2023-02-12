@@ -1,4 +1,10 @@
 ## 2023-02-11
+#### WCSharp.SaveLoad
+* Adding additional ability ids for storage is now done via a new `SaveSystem` instead of `SaveSystem<T>`.
+* Default data storage capacity has been increased from 2000 to 6000 characters.
+* Storage space warning has been moved from 50% to 75% of capacity.
+
+## 2023-02-11
 #### WCSharp.DateTime
 * Fixed the `==`, `!=`, `>`, `>=`, `<` and `<=` operators for WcDateTime and WcTimeSpan not handling null values correctly.
 * Fixed `CompareTo` for WcDateTime and WcTimeSpan not handling null values correctly.
