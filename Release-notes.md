@@ -1,3 +1,9 @@
+## 2023-03-03
+#### WCSharp.Shared
+* Added new extension methods for group enumeration: `FirstOrDefault`, `ToList` and `ToHashSet`. These methods use a faster way of enumerating a group, but also they don't use the slower yield enumeration. In practice, they are always faster than the old `Enumerate` which is marked as obsolete for now.
+* Improved the performance of the `Heal` unit extension method.
+* The other packages have been updated to utilise these new extension methods where applicable.
+
 ## 2023-02-11
 #### WCSharp.SaveLoad
 * Adding additional ability ids for storage is now done via a new `SaveSystem` instead of `SaveSystem<T>`.
