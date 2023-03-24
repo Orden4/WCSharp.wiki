@@ -1,3 +1,7 @@
+## 2023-03-24
+* Fixed a potential desync when retrieving a synced DateTime.
+* Changed the EnableDebug methods to log both the exception message and the stack trace, instead of just the message.
+
 ## 2023-03-03
 #### WCSharp.Shared
 * Added new extension methods for group enumeration: `FirstOrDefault`, `ToList` and `ToHashSet`. These methods use a faster way of enumerating a group, but also they don't use the slower yield enumeration. In practice, they are always faster than the old `Enumerate` which is marked as obsolete for now.
