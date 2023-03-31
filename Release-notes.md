@@ -1,3 +1,6 @@
+## 2023-03-31
+* Fixed an off-by-one error when sending messages across the SyncSystem. If your save just happened to be `(240\*x)+1` characters long, it would generate an invalid message.
+
 ## 2023-03-24
 * Fixed a potential desync when retrieving a synced DateTime.
 * Changed the EnableDebug methods to log both the exception message and the stack trace, instead of just the message.
