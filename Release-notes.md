@@ -1,9 +1,9 @@
 ## 2023-09-24 (v.2.2.0)
 * Add new [[WCSharp.W3MMD|WCSharp.W3MMD]] package.
 * Periodic events and intervals on buffs and missiles will now potentially tick multiple times in a single frame if the interval is less than a single tick.
-* Made many previous internal fields on missiles public properties instead so they can be more easily used for new implementations or those who just prefer radians.
+* Made many previously internal fields on missiles public properties instead so they can be more easily used for new implementations or those who just prefer radians.
 * Each missile now has a set of flight modes to better control how they handle terrain.
-* Replaced the Disable/ReactiveArc methods on basic and curve missiles with a property that handles the logic automatically.
+* Replaced the Disable/ReactivateArc methods on basic and curve missiles with a property that handles the logic automatically.
 * Change Lightning and Missile system to handle Z coordinate retrieval via a new static method in Shared.Util.
 * Added an [auto generated documentation](https://github.com/Orden4/WCSharp/blob/master/Docs/README.md) based on the Visual Studio XML documentation.
 
