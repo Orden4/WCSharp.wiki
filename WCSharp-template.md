@@ -7,7 +7,8 @@ When installing visual studio, select the following workloads:
 * Other Toolsets > .NET Core cross-platform development
 
 # Template
-A map template is available for download [here](https://mega.nz/folder/m8IiiBRJ#y6RGS4ppXMuo1fi5Z2yjLw). This template comes with a Launcher project that will compile your map, a Source project that you can add your map code to, and a default WarCraft III map file containing only the dummy unit type that is required by [[WCSharp.Dummies|WCSharp.Dummies]].
+A map template is available for download [here](https://mega.nz/folder/m8IiiBRJ#y6RGS4ppXMuo1fi5Z2yjLw).  
+This template comes with a Launcher project that will compile your map, a Source project that you can add your map code to, and a default WarCraft III map file containing only the dummy unit type that is required by [[WCSharp.Dummies|WCSharp.Dummies]].
 
 If you are not interested in some or all of the WCSharp packages, the fastest way to remove them is by simplying opening the `Source/Source.csproj` file and removing all the lines along the lines of `<PackageReference Include="WCSharp.Buffs" Version="x.y.z" />`. Alternatively, use the NuGet Package Manager described in the below "Updating" section. Do NOT remove War3Api.
 
@@ -34,6 +35,10 @@ The WCSharp template comes with an empty map already, but in case you want to se
 5. Save the map as Warcraft III Scenario Folder - Expansion
 
 # Changelog
+**September 24, 2023**
+- Removed the mostly useless Assets folder/functionality.
+- Updated dependencies.
+
 **December 31, 2022**
 - Updated dependencies to fix an error with how interpolated strings were being decompiled. See [this issue](https://github.com/Orden4/WCSharp/issues/7) for more information.
 
