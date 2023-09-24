@@ -124,4 +124,4 @@ Below is an overview of all the properties available on the various missile type
 | IsArcing | BasicMissile | No | Whether the missile is currently performing an arcing motion. Can be used to re-enable the behavior if it was disabled due to rapid target movement. |
 | IsArcingOrCurving | CurveMissile | No | Whether the missile is currently performing an arcing or curving motion. Can be used to re-enable the behavior if it was disabled due to rapid target movement. |
 
-* Technically required, but will be specified via the constructor.
+\*Technically required, but will be specified via the constructor.
