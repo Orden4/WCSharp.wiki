@@ -78,39 +78,50 @@ Below is an overview of all the properties available on the various missile type
 | Name | Used by | Required | Description |
 |---|---|---|---|
 | Active | All | No | Inherited from IPeriodicDisposableAction. Set to false to disable and dispose. |
-| Speed | All | Yes | The speed in units per second at which the missile will travel. |
+| Speed | All | Yes | The speed at which the missile will travel, expressed in units per second. |
+| SpeedPerTick | All | Yes | The speed at which the missile will travel, expressed in units per tick. |
 | EffectString | All | Yes | The effect string to use for the effect. Can be altered mid-flight and will be updated accordingly. |
 | Curve | CurveMissile | Yes | Dictates the curve at which the arc will occur. Technically not required, but if unused, you should use BasicMissile instead for greater performance. |
-| TurnRate | HomingMissile | Yes | Dictates the rate at which the missile can turn itself, specified in degrees per second. Defaults to 0. |
+| TurnRate | HomingMissile | Yes | Dictates the rate at which the missile can turn itself, expressed in degrees per second. Defaults to 0. |
+| TurnPeriod | HomingMissile | Yes | Dictates the rate at which the missile can turn itself, expressed in seconds per rotation. Defaults to 0. |
+| TurnVelocityRad | HomingMissile | Yes | Dictates the rate at which the missile can turn itself, expressed in degrees per second. Defaults to 0. |
 | Acceleration | MomentumMissile | Yes | The acceleration speed of the MomentumMissile, in units per second. |
 | Acceleration | MaximumSpeed | Yes | The maximum speed of the MomentumMissile, in units per second. Note that you cannot set the speed to higher than the maximum speed. |
 | Range | OrbitalMissile | Yes | The range at which the missile will orbit from the target in units. |
-| OrbitalPeriod | OrbitalMissile | Yes* | Defines the orbit period in seconds. (*Use either OrbitalPeriod or Speed.) |
+| OrbitalPeriod | OrbitalMissile | Yes | Defines the orbit period in seconds. |
+| OrbitalVelocity | OrbitalMissile | Yes | Defines the orbit period in radians per tick. |
+| Mode | All | No | The current flight mode of the missile. Each missile type has different flight modes, typically for handling terrain height. In most cases, the default will be preferred. |
 | EffectScale | All | No | The scale of the effect. Can be altered mid-flight and will be updated accordingly. Defaults to 1. |
+| ImpactLeeway | All | No | Can be used to increase the distance from which the missile can impact the target. Defaults to 0. |
 | Interval | All | No | Determines how frequently the missile will run the OnPeriodic method. Disabled if 0 (default). |
 | CollisionSize | All | No | Will trigger OnCollision for any units that come within the given range of the missile. Disabled if 0 (default). |
 | CasterLaunchZ | All | No | Functionally identical to "Art - Projectile Launch - Z". |
 | TargetImpactZ | All | No | Functionally identical to "Art - Projectile Impact - Z". |
-| Caster | All | No** | The unit that created this missile. |
-| CastingPlayer | All | No** | The owner (of the unit) that created this missile. Does NOT automatically update if the caster changes owner. |
-| CasterX | All | No** | The X coordinate from which this missile was launched. |
-| CasterY | All | No** | The Y coordinate from which this missile was launched. |
-| CasterZ | All | No** | The Z coordinate from which this missile was launched. |
-| Target | All | No** | The unit that created this missile. |
-| TargetPlayer | All | No** | The owner (of the unit) targeted by this missile. Does NOT automatically update if the target changes owner. |
-| TargetX | All | No** | The X coordinate which this missile is targeting. Automatically updated while the target is alive. |
-| TargetY | All | No** | The Y coordinate which this missile is targeting. Automatically updated while the target is alive. |
-| TargetZ | All | No** | The Z coordinate which this missile is targeting. Automatically updated while the target is alive. |
+| Caster | All | No* | The unit that created this missile. |
+| CastingPlayer | All | No* | The owner (of the unit) that created this missile. Does NOT automatically update if the caster changes owner. |
+| CasterX | All | No* | The X coordinate from which this missile was launched. |
+| CasterY | All | No* | The Y coordinate from which this missile was launched. |
+| CasterZ | All | No* | The Z coordinate from which this missile was launched. |
+| Target | All | No* | The unit that created this missile. |
+| TargetPlayer | All | No* | The owner (of the unit) targeted by this missile. Does NOT automatically update if the target changes owner. |
+| TargetX | All | No* | The X coordinate which this missile is targeting. Automatically updated while the target is alive. |
+| TargetY | All | No* | The Y coordinate which this missile is targeting. Automatically updated while the target is alive. |
+| TargetZ | All | No* | The Z coordinate which this missile is targeting. Automatically updated while the target is alive. |
 | MissileX | All | No | The current X coordinate of the missile. |
 | MissileY | All | No | The current Y coordinate of the missile. |
 | MissileZ | All | No | The current Z coordinate of the missile. |
 | Yaw | All | No | The current yaw of the missile in degrees. |
 | Pitch | All | No | The current pitch of the missile in degrees. |
 | Roll | All | No | The current roll of the missile in degrees. |
+| YawRad | All | No | The current yaw of the missile in radians. |
+| PitchRad | All | No | The current pitch of the missile in radians. |
+| RollRad | All | No | The current roll of the missile in radians. |
 | CurrentAngle | All | No | The current angle of the missile in degrees, identical to yaw, just in layman's terms. |
 | SpinPeriod | All | No | The amount of seconds it takes for the missile to spin once. Defaults to 0 (default). |
+| SpinVelocityRad | All | No | The velocity of the spin in radians per tick. |
 | InitialAngle | HomingMissile | No | The initial angle to use for the HomingMissile. Can be left at null to use the angle to the target. |
 | InitialAngle | MomentumMissile | No | The initial angle to use for the MomentumMissile. Can be left at null to use the angle to the target. |
-| InitialAngle | OrbitalMissile | No | The initial angle to use for the OrbitalMissile. Can be left at null to use a random angle. |
+| IsArcing | BasicMissile | No | Whether the missile is currently performing an arcing motion. Can be used to re-enable the behavior if it was disabled due to rapid target movement. |
+| IsArcingOrCurving | CurveMissile | No | Whether the missile is currently performing an arcing or curving motion. Can be used to re-enable the behavior if it was disabled due to rapid target movement. |
 
-** Technically required, but will be specified via the constructor.
+* Technically required, but will be specified via the constructor.

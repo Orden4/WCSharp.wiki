@@ -1,5 +1,14 @@
+## 2023-09-24
+* Add new [[WCSharp.W3MMD|WCSharp.W3MMD]] package.
+* Periodic events and intervals on buffs and missiles will now potentially tick multiple times in a single frame if the interval is less than a single tick.
+* Made many previous internal fields on missiles public properties instead so they can be more easily used for new implementations or those who just prefer radians.
+* Each missile now has a set of flight modes to better control how they handle terrain.
+* Replaced the Disable/ReactiveArc methods on basic and curve missiles with a property that handles the logic automatically.
+* Change Lightning and Missile system to handle Z coordinate retrieval via a new static method in Shared.Util.
+* Added an [auto generated documentation](https://github.com/Orden4/WCSharp/blob/master/Docs/README.md) based on the Visual Studio XML documentation.
+
 ## 2023-03-31
-* Fixed an off-by-one error when sending messages across the SyncSystem. If your save just happened to be `(240\*x)+1` characters long, it would generate an invalid message.
+* Fixed an off-by-one error when sending messages across the SyncSystem. If your save just happened to be `(240*x)+1` characters long, it would generate an invalid message.
 
 ## 2023-03-24
 * Fixed a potential desync when retrieving a synced DateTime.
