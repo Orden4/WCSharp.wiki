@@ -7,7 +7,7 @@ SetUnitState(unit, UNIT_STATE_MANA, GetUnitState(unit, UNIT_STATE_MANA) + 50); /
 KillUnit(unit); // Kill the unit
 
 // WCSharp.Api
-var unit = unit.Create("hfoo", Player(0), 0, 0, 270);
+var unit = unit.Create("hfoo", Player(0), 0, 0, 270); // constructor support will be added in the future, there's a bug with CSharpLua for the time being
 unit.Mana += 50;
 unit.Kill();
 ```
@@ -34,7 +34,7 @@ var coreSystemFiles = CSharpLua.CoreSystem.CoreSystemProvider.GetCoreSystemFiles
 # Tips & tricks
 * Remember that you can always use War3Api style code by simply adding a static import to `WCSharp.Api.Common`
 * All event-related information is centered in the `@event` class, e.g. `@event.Unit` is identical to `GetTriggerUnit();`
-* Whenever you need to clean something up to prevent a memory leak, simply call its `Dispose` method. All actions that remove, destroy or otherwise get rid of a WC3 handle has been unified under `IDisposable` implementations
+* Whenever you need to clean something up to prevent a memory leak, simply call its `Dispose` method. All actions that remove, destroy or otherwise get rid of a WC3 handle has been unified under `IDisposable` implementations. Due to a bug with CSharpLua however, you should not use `using var` on WC3 handles for now
 * Ability fields provide detailed information regarding which fields they're used in via IntelliSense, allowing you to more easily find which field you should be editing
 
 # Things to keep in mind
