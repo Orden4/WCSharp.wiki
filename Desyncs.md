@@ -1,7 +1,5 @@
 This page is primarily dedicated towards desyncs within the C# context. There are a lot of things that can cause desyncs, but for the more general ones I recommend looking at other online sources, such as [this thread on Hiveworkshop](https://www.hiveworkshop.com/threads/known-causes-of-desync.317486/).
 
-Within the context of C#, there are a few things that are either not mentioned in the above thread, or are non-obvious due to the process of converting the C# source code to lua output. As such, here is a comprehensive list:
-
 ### GetHandleId
 Do not use GetHandleId. Ever.
 
