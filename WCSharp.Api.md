@@ -16,6 +16,7 @@ Methods and properties exist for almost all WC3 handles that you are likely to u
 
 # Transitioning from War3Api to WCSharp.Api
 **If you are starting a new project, you can simply use the [[WCSharp template|WCSharp-template]] to get started.**
+
 The procedure isn't the cleanest, but it's fairly simple regardless. The process is as follows:
 * In your "Launcher" project, use NuGet to install `WCSharp.CSharpLua.CoreSystem`. Additionally, ensure that `War3Net.CSharpLua` is at least version 2.0.0.
 * In your "Source" project, use NuGet to install WCSharp.Api
