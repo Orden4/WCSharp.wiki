@@ -29,3 +29,8 @@ var angle = AngleBetweenPoints(GetTriggerUnit(), 0, 0);
 ```
 
 Additionally, any methods not present in `FastUtil` are either not able to be inlined, or are already inlined by default (as no argument has the above problem).
+
+### TypeWrapper
+TypeWrapper is a simple wrapper class that can be used to circumvent issues with reflection. This class has no purpose outside of reflection.
+
+Normally speaking, if you create a method that expects an argument of type `unit`, or any other WC3 type, this causes problems with matching that type using reflection, as it may be unable to determine the type of `unit`. By changing the argument to `TypeWrapper<unit>`, the issue is resolved.

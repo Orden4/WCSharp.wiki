@@ -1,6 +1,7 @@
 * **[[Home|Home]]**
 * **[[WCSharp template|WCSharp-template]]**
 * **[[Release notes|Release-notes]]**
+* **[[Desyncs|Desyncs]]**
 * **[[Upgrading to War3Net v5.x|Upgrading-to-War3Net-v5.x]]**
 * **[[WCSharp.Api|WCSharp.Api]]**
 * **[[WCSharp.Buffs|WCSharp.Buffs]]**

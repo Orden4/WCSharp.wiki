@@ -1,4 +1,12 @@
-## 2023-09-24 (v.2.2.0)
+## 2024-03-01 (v3.0.0)
+* Add new [[WCSharp.Api|WCSharp.Api]] package.
+* Update all packages to utilise WCSharp.Api instead of War3Api.
+* Added a large number of additional properties to missiles so that you can interact with it directly instead of using the more human-readable ones (e.g. speed in units per tick, angle in radians).
+* Remove all instances of GetHandleId from WCSharp packages to prevent potential desyncs.
+* Fixed an issue where unregistering one event could cause it to unregister all grouped events.
+* Add a TypeWrapper class to WCSharp.Shared which acts as a solution to reflection-based type checking of WC3 types. For more information, see the package page.
+
+## 2023-09-24 (v2.2.0)
 * Add new [[WCSharp.W3MMD|WCSharp.W3MMD]] package.
 * Periodic events and intervals on buffs and missiles will now potentially tick multiple times in a single frame if the interval is less than a single tick.
 * Made many previously internal fields on missiles public properties instead so they can be more easily used for new implementations or those who just prefer radians.
@@ -47,7 +55,7 @@
 #### WCSharp.SaveLoad
 OnSaveLoaded now returns an enum indicating the state of the save loaded instead of just a boolean. Previously it wasn't possible to determine whether a new save was returned because it failed to load an existing save, or whether the player simply had no save file. This value can now be used to determine that, so that you can potentially warn a player whose save failed to load that continuing to play will cause their save file to be reset.
 
-## 2022-12-23 (v.2.1.0)
+## 2022-12-23 (v2.1.0)
 * Start of this documentation.
 * Upgraded all packages to 2.1.0.
 * Upgraded to .NET 6.

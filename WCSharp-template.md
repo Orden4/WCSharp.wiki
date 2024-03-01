@@ -1,10 +1,9 @@
 # Installation
-If you're totally new to mapmaking in C#, you'll need to download and install Visual Studio 2019 first. You can simply download the Community version.  
-If you already have Visual Studio installed, note that WCSharp is built for .NET 5 and requires v16.8 or higher.
+If you're totally new to mapmaking in C#, you'll need to download and install Visual Studio 2022 first. You can simply download the Community version.  
+If you already have Visual Studio installed, note that WCSharp is built for .NET 6 and requires v17.0 or higher.
 
 When installing visual studio, select the following workloads:
 * Desktop & Mobile > .NET Desktop development
-* Other Toolsets > .NET Core cross-platform development
 
 # Template
 A map template is available for download [here](https://mega.nz/folder/m8IiiBRJ#y6RGS4ppXMuo1fi5Z2yjLw).  
@@ -35,6 +34,10 @@ The WCSharp template comes with an empty map already, but in case you want to se
 5. Save the map as Warcraft III Scenario Folder - Expansion
 
 # Changelog
+**March 1, 2024**
+- Upgraded to use WCSharp.Api instead of War3Api.
+- Updated dependencies.
+
 **September 24, 2023**
 - Removed the mostly useless Assets folder/functionality.
 - Updated dependencies.
