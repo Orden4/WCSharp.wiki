@@ -15,7 +15,8 @@ Thanks to CSharpLua templates, despite behaving more like C# objects than WC3 ha
 Methods and properties exist for almost all WC3 handles that you are likely to use in a project, but if need be you can always fall back to War3Api style code. The WCSharp API still has the entire `Common.j` and `Blizzard.j` accessible via `WCSharp.Api.Common` and `WCSharp.Api.Blizzard`, allowing you to use the same style if need be to access all of WC3's functionality. This also makes it simple to transition a project from War3Api to WCSharp.
 
 # Transitioning from War3Api to WCSharp.Api
-As the WCSharp API is not fully released yet, the procedure isn't the cleanest, but it's fairly simple regardless. The process is as follows:
+**If you are starting a new project, you can simply use the [[WCSharp template|WCSharp-template]] to get started.**
+The procedure isn't the cleanest, but it's fairly simple regardless. The process is as follows:
 * In your "Launcher" project, use NuGet to install `WCSharp.CSharpLua.CoreSystem`. Additionally, ensure that `War3Net.CSharpLua` is at least version 2.0.0.
 * In your "Source" project, use NuGet to install WCSharp.Api
 * In your "Source" project, use NuGet to install the v3.0.0 pre-release versions of any WCSharp packages you are using (be sure to enable "Include pre-release" on your search bar)
