@@ -19,9 +19,9 @@ Methods and properties exist for almost all WC3 handles that you are likely to u
 
 The procedure isn't the cleanest, but it's fairly simple regardless. The process is as follows:
 * In your "Launcher" project, use NuGet to install `WCSharp.CSharpLua.CoreSystem`. Additionally, ensure that `War3Net.CSharpLua` is at least version 2.0.0.
-* In your "Source" project, use NuGet to install WCSharp.Api
-* In your "Source" project, use NuGet to install the v3.0.0 pre-release versions of any WCSharp packages you are using (be sure to enable "Include pre-release" on your search bar)
-* Use some text editing tool (e.g. Notepad++) to mass replace `using static War3Api.Common;` with `using WCSharp.Api;\r\nusing static WCSharp.Api.Common;`
+* In your "Source" project, use NuGet to install WCSharp.Api.
+* In your "Source" project, use NuGet to install the v3.x versions of any WCSharp packages you are using.
+* Use some text editing tool (e.g. Notepad++) to mass replace `using static War3Api.Common;` with `using WCSharp.Api;\r\nusing static WCSharp.Api.Common;`.
 * In your "Launcher/Program.cs" file, adjust the part that loads the core system files as such:  
 ```csharp
 // Old
@@ -34,10 +34,10 @@ var coreSystemFiles = CSharpLua.CoreSystem.CoreSystemProvider.GetCoreSystemFiles
 ```
 
 # Tips & tricks
-* Remember that you can always use War3Api style code by simply adding a static import to `WCSharp.Api.Common`
-* All event-related information is centered in the `@event` class, e.g. `@event.Unit` is identical to `GetTriggerUnit();`
-* Whenever you need to clean something up to prevent a memory leak, simply call its `Dispose` method. All actions that remove, destroy or otherwise get rid of a WC3 handle has been unified under `IDisposable` implementations. Due to a bug with CSharpLua however, you should not use `using var` on WC3 handles for now
-* Ability fields provide detailed information regarding which fields they're used in via IntelliSense, allowing you to more easily find which field you should be editing
+* Remember that you can always use War3Api style code by simply adding a static import to `WCSharp.Api.Common`.
+* All event-related information is centered in the `@event` class, e.g. `@event.Unit` is identical to `GetTriggerUnit();`.
+* Whenever you need to clean something up to prevent a memory leak, simply call its `Dispose` method. All actions that remove, destroy or otherwise get rid of a WC3 handle has been unified under `IDisposable` implementations. Due to a bug with CSharpLua however, you should not use `using var` on WC3 handles for now.
+* Ability fields provide detailed information regarding which fields they're used in via IntelliSense, allowing you to more easily find which field you should be editing.
 
 # Things to keep in mind
 There are a few things to keep in mind when using the WCSharp API.
