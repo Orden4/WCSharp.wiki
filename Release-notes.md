@@ -1,7 +1,7 @@
 ## 2024-03-01 (v3.0.0)
 * Add new [[WCSharp.Api|WCSharp.Api]] package.
 * Update all packages to utilise WCSharp.Api instead of War3Api.
-* Added a large number of additional properties to missiles so that you can interact with it directly instead of using the more human-readable ones (e.g. speed in units per tick, angle in radians).
+* Fixed the speed of orbital projectiles being incorrect.
 * Remove all instances of GetHandleId from WCSharp packages to prevent potential desyncs.
 * Fixed an issue where unregistering one event could cause it to unregister all grouped events.
 * Add a TypeWrapper class to WCSharp.Shared which acts as a solution to reflection-based type checking of WC3 types. For more information, see the package page.
