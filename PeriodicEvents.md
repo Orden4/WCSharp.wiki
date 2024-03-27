@@ -67,3 +67,10 @@ public class TestTrigger : IPeriodicAction
 
 # PeriodicDisposableTrigger
 An alternative to `IPeriodicAction/PeriodicTrigger` is `IPeriodicDisposableAction/PeriodicDisposableTrigger`. These two essentially work the same, but add an additional `Dispose` method to every IPeriodicDisposableAction that is automatically invoked after `Active` is set to false. This alternative is used by, for example, [[WCSharp.Missiles|WCSharp.Missiles]] to clean up the special effect and perform other required actions.
+
+# SmoothTrigger / SmoothDisposableTrigger
+Additionally, there are "smooth" variants of the standard periodic ones. These are for when you want the actions to trigger more granularly from one another.
+
+For example, consider if you have a PeriodicTrigger with an interval of 1 seconds. At time 0.0, you add Action1, at time 0.5, you add Action2. In this case, both actions will execute at time 1.0, 2.0, 3.0, etc. This is generally not a significant issue if your interval is small, players won't notice anyway. However, if your interval is longer, it can become more noticeable and even problematic.
+
+For this reason, SmoothTrigger and SmoothDisposableTrigger offer a smoother alternative. In the above example, they will maintain the initial add timings, and trigger Action1 at 1.0/2.0/3.0 and Action2 at 0.5/1.5/2.5.

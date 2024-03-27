@@ -1,3 +1,6 @@
+## 2024-03-27
+* Add SmoothTrigger and SmoothDisposableTrigger to [[WCSharp.Events|PeriodicEvents]].
+
 ## 2024-03-01 (v3.0.0)
 * Add new [[WCSharp.Api|WCSharp.Api]] package.
 * Update all packages to utilise WCSharp.Api instead of War3Api.
