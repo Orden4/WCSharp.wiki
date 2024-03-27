@@ -1,5 +1,5 @@
 ## 2024-03-27
-* Add SmoothTrigger and SmoothDisposableTrigger to [WCSharp.Events 'PeriodicEvents'](#smoothtrigger--smoothdisposabletrigger).
+* Add SmoothTrigger and SmoothDisposableTrigger to [[WCSharp.Events|PeriodicEvents#smoothtrigger--smoothdisposabletrigger]].
 
 ## 2024-03-01 (v3.0.0)
 * Add new [[WCSharp.Api|WCSharp.Api]] package.
