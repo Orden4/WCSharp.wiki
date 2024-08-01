@@ -1,3 +1,7 @@
+## 2024-08-02
+* Add GetRandomAngle and GetRandomAngleRad to Util.
+* Change WCSharp.Missiles and WCSharp.Buffs to only skip effect creation if `EffectString` is null, rather than if null or empty string.
+
 ## 2024-03-27
 * Add SmoothTrigger and SmoothDisposableTrigger to [[WCSharp.Events|PeriodicEvents#smoothtrigger--smoothdisposabletrigger]].
 
