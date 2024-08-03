@@ -1,5 +1,6 @@
 ## 2024-08-02
-* Add GetRandomAngle and GetRandomAngleRad to Util.
+* Add GetRandomAnglel, GetRandomAngleRad and IsInRange to Util.
+* Allow for WCSharp.Missile.RunCollisions to be overridden.
 * Change WCSharp.Missiles and WCSharp.Buffs to only skip effect creation if `EffectString` is null, rather than if null or empty string.
 
 ## 2024-03-27
